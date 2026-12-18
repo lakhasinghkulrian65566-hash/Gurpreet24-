@@ -1,0 +1,6 @@
+{
+  "name": "DroidPack Studio",
+  "description": "Configure Android WebView, TWA, and Capacitor wrappers, generate adaptive launcher icons, and export a ready-to-compile Gradle Android APK project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
